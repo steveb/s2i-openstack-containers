@@ -1,2 +1,2 @@
-master upper-constraints https://opendev.org/openstack/requirements.git master b8de3b00af9dd2ffc1a85bf836cf3c7ee9e8bac7
-master neutron https://opendev.org/openstack/neutron.git master 759dc67239650b0e1018ba24c564c65886abd61e
+master upper-constraints https://opendev.org/openstack/requirements.git master 5f6b132b62b19dd600725c288d5f59986e0170ee
+master neutron https://opendev.org/openstack/neutron.git master d55693cd676e016b3e4ce656362b8faa1816d80f
